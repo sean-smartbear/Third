@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Root signature="{24B6FA0B-0143-461A-9758-AEB9E9A9428B}" version="15.0" key="{34F60F4B-349B-4447-9B4D-E21E7A42E40F}">
+	<children>
+		<child name="TestProject1" key="{0B15BB1B-2D32-4617-9187-426765A2813F}" path="TestProject1\TestProject1.mds" />
+	</children>
+	<testItems key="{0C671E65-B5F5-4A18-920E-FE45A4B9A5BC}">
+		<children>
+			<testItem key="{0B15BB1B-2D32-4617-9187-426765A2813F}" enabled="True" timeout="0" stopOnError="True" description="" />
+		</children>
+	</testItems>
+	<variables key="{AD6C4EDA-D21B-4E11-BB49-AB69890E88B5}" />
+	<analysis key="{3DAFF3DF-B7EA-442A-A570-0E4A0B75530C}" />
+	<scc key="{C900492B-D218-429C-9AA0-264B7D78CA88}" name="Git Plugin">
+		<data />
+	</scc>
+</Root>
